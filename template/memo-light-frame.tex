@@ -1,0 +1,67 @@
+\documentclass[12pt,letterpaper]{article}
+
+\usepackage[top=0.55in,bottom=0.55in,left=0.78in,right=0.78in]{geometry}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage{xcolor}
+\usepackage{fontspec}
+\usepackage{titlesec}
+
+\IfFontExistsTF{Avenir Next}{\setmainfont{Avenir Next}}{\setmainfont{TeX Gyre Heros}}
+\IfFontExistsTF{Avenir Next}{\setsansfont{Avenir Next}}{\setsansfont{TeX Gyre Heros}}
+\IfFontExistsTF{Avenir Next}{\newfontfamily\titlefont{Avenir Next}}{\newfontfamily\titlefont{TeX Gyre Heros}}
+
+\newcommand\BackgroundPic{%
+\put(0,0){%
+\parbox[b][\paperheight]{\paperwidth}{%
+\vfill
+\centering
+\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio=false]{../assets/backgrounds/background-light-frame.png}
+\vfill
+}}}
+
+\titleformat{\section}
+  {\normalfont\fontsize{14}{16}\bfseries\sffamily\color{MidnightBlue}}{\thesection}{1em}{}
+
+\definecolor{MidnightBlue}{RGB}{30,58,85}
+\definecolor{BodyGray}{RGB}{45,54,62}
+\linespread{1.12}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0.08em}
+
+\begin{document}
+\color{BodyGray}
+\fontsize{10.5}{12.5}\selectfont
+\AddToShipoutPictureBG*{\BackgroundPic}
+
+\begin{center}
+{\titlefont\fontsize{21}{25}\selectfont\bfseries\color{MidnightBlue} Strategic Recommendation for a Community Solar and Storage Program}
+\end{center}
+
+\vspace{0.12cm}
+\noindent
+\begin{tabular}{@{}ll}
+\textbf{TO:} & Demonstration Energy Council \\
+\textbf{FROM:} & Example Strategy Group \\
+\textbf{DATE:} & January 1, 2030
+\end{tabular}
+
+\vspace{0.16cm}
+\noindent\textcolor{MidnightBlue}{\rule{\textwidth}{0.8pt}}
+
+\noindent Dear Council Members,
+
+This memo presents an illustrative planning scenario for expanding clean electricity access across a mid-sized community. The figures, organizations, and recommendations below are fictional demonstration content intended to show the memo's structure; they are not an operational plan or a statement about any real client.
+
+We compare three deployment scenarios for serving approximately 18,000 households: rooftop solar only, utility-scale solar only, and a hybrid program with community batteries. In this fictional example, the hybrid strategy is preferred because it balances installation speed, local participation, and grid reliability. The illustrative portfolio combines 35\% rooftop capacity, 65\% shared solar capacity, and 144 MWh of battery storage. Its estimated cost of \$210 million demonstrates how a decision memo can present a cost--reliability trade-off.
+
+To mitigate disruptions such as supply delays, inverter faults, and extreme-weather events, we recommend a risk-constrained operating policy that targets at least 98\% critical-load availability. A reserve of replacement inverters, flexible demand contracts, and 20 MWh of dispatchable battery capacity can absorb short interruptions without moving the program's critical path. The exact reserve should be recalculated after real reliability data becomes available.
+
+For long-term sustainment, we recommend a shared operations center with scheduled battery maintenance and a component-replacement fund. A four-hour storage duration, a 30-day critical-spares inventory, and a 99\% service-level target show how resilience assumptions can be presented alongside generation capacity. These figures are examples only; a real plan would require validated demand distributions, interconnection limits, maintenance schedules, and safety requirements.
+
+Environmentally, the example assessment combines lifecycle carbon, land use, and neighborhood air-quality indicators. Rooftop installations are prioritized where they avoid new land disturbance, while shared solar sites are screened for habitat and community impacts.
+
+\vspace{0.08cm}
+\noindent Sincerely,\\
+\noindent Example Strategy Group
+\end{document}

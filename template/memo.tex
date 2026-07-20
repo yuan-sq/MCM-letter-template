@@ -1,0 +1,71 @@
+\documentclass[12pt,letterpaper]{article}
+
+\usepackage[top=0.3in,bottom=0.3in,left=0.8in,right=0.8in]{geometry}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage{xcolor}
+\usepackage{fontspec}
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+\IfFontExistsTF{Comic Sans MS}{\setmainfont{Comic Sans MS}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{TeX Gyre Heros}}
+\IfFontExistsTF{Comic Sans MS}{\newfontfamily\titlefont{Comic Sans MS}}{\newfontfamily\titlefont{TeX Gyre Heros}}
+
+\newcommand\BackgroundPic{%
+\put(0,0){%
+\parbox[b][\paperheight]{\paperwidth}{%
+\vfill
+\centering
+\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio=false]{../assets/backgrounds/background-starfield.png}
+\vfill
+}}}
+
+\titleformat{\section}
+  {\normalfont\fontsize{14}{16}\bfseries\sffamily}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\fontsize{12}{14}\bfseries\sffamily}{\thesubsection}{1em}{}
+
+\linespread{1.2}
+
+\begin{document}
+\color{white}
+\fontsize{11}{13}\selectfont
+\AddToShipoutPictureBG*{\BackgroundPic}
+
+\begin{center}
+{\titlefont\fontsize{20}{24}\selectfont\bfseries Strategic Recommendation for a Community Solar and Storage Program}
+\end{center}
+
+\vspace{0.3cm}
+
+\noindent
+\begin{tabular}{@{}ll}
+\textbf{TO:} & Demonstration Energy Council \\
+\textbf{FROM:} & Example Strategy Group \\
+\textbf{DATE:} & January 1, 2030\\
+\end{tabular}
+
+\vspace{0.3cm}
+\noindent\rule{\textwidth}{0.4pt}
+
+\noindent Dear Council Members,
+
+\vspace{0.3cm}
+
+This memo presents an illustrative planning scenario for expanding clean electricity access across a mid-sized community. The figures, organizations, and recommendations below are fictional demonstration content intended to show the memo's structure; they are not an operational plan or a statement about any real client.
+
+We compare three deployment scenarios for serving approximately 18,000 households: rooftop solar only, utility-scale solar only, and a hybrid program with community batteries. In this fictional example, the hybrid strategy is preferred because it balances installation speed, local participation, and grid reliability. The illustrative portfolio combines 35\% rooftop capacity, 65\% shared solar capacity, and 144 MWh of battery storage. Its estimated cost of \$210 million is included only to demonstrate how a decision memo can present a cost--reliability trade-off.
+
+To mitigate disruptions such as supply delays, inverter faults, and extreme-weather events, we recommend a risk-constrained operating policy that targets at least 98\% critical-load availability. A reserve of replacement inverters, flexible demand contracts, and 20 MWh of dispatchable battery capacity can absorb short interruptions without moving the program's critical path. The exact reserve should be recalculated after real reliability data becomes available.
+
+For long-term sustainment, we recommend a shared operations center with scheduled battery maintenance and a component-replacement fund. A four-hour storage duration, a 30-day critical-spares inventory, and a 99\% service-level target show how resilience assumptions can be presented alongside generation capacity. These figures are examples only; a real plan would require validated demand distributions, interconnection limits, maintenance schedules, and safety requirements.
+
+Environmentally, the example assessment combines lifecycle carbon, land use, and neighborhood air-quality indicators. Rooftop installations are prioritized where they avoid new land disturbance, while shared solar sites are screened for habitat and community impacts. This approach keeps environmental and equity criteria visible alongside schedule, cost, and reliability rather than treating them as an afterthought.
+
+In summary, the illustrative hybrid solar program, reserve storage, and shared operations model provide a clear decision framework for a community energy program. Before use in any real proposal, every value, assumption, citation, and recommendation must be replaced or confirmed by the responsible project team.
+
+\vspace{0.1cm}
+\noindent Sincerely,\\
+\noindent Example Strategy Group
+\end{document}
